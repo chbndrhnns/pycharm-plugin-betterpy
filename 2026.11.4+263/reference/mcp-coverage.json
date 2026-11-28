@@ -1529,13 +1529,15 @@
       "semanticFailure": "missing",
       "variants": {
         "getitem": "untested",
-        "setitem": "untested"
+        "setitem": "untested",
+        "delitem": "untested"
       },
       "junie": "untested",
       "scenarioIds": [
         "item_operation_usages-missing-file",
         "item_operation_usages-behavior",
-        "item_operation_usages-setitem"
+        "item_operation_usages-setitem",
+        "item_operation_usages-delitem"
       ],
       "validationArtifact": "6e210097be149711a06a35cdbd07864b3165f151ca089dbb3d82f36db38a45a4",
       "historicalFailures": [],

@@ -175,8 +175,17 @@
       const root = this.data[this.index];
       return this.branch ? {...root, ...root.branches[this.branch], token_streams: root.token_streams} : root;
     }
-    choose(outcome) {
-      const decision = this.state.decision;
+    findModalDecision(modalId, outcome) {
+      if (this.state.decision?.outcomes[outcome]) return this.state.decision;
+      for (let i = this.frameIndex; i >= 0; i--) {
+        const state = this.scene.frames[i].state;
+        if (state.modal?.id !== modalId) break;
+        if (state.decision?.outcomes[outcome]) return state.decision;
+      }
+      return null;
+    }
+    choose(outcome, decisionOverride = null) {
+      const decision = decisionOverride || this.state.decision;
       const key = decision?.outcomes[outcome];
       if (!key) return false;
       const priorTime = this.time;
@@ -186,8 +195,15 @@
       this.q('input[type=range]').max = this.scene.duration;
       // Default continuation shows the remaining form edits; alternatives start
       // at their fork and never pass through the default source changes.
+      const activated = this.scene.frames.find(
+        frame => frame.time > this.scene.entry && frame.state.modal?.activated === outcome
+      );
       const first = this.scene.frames.find(frame => frame.time > this.scene.entry);
-      this.seek(outcome === decision.default ? priorTime : (first?.time ?? this.scene.duration));
+      this.seek(
+        outcome === decision.default
+          ? priorTime
+          : (activated?.time ?? first?.time ?? this.scene.duration)
+      );
       this.play();
       return true;
     }
@@ -1118,7 +1134,8 @@
         button.disabled=item.enabled===false;
         if(item.reason) button.title=item.reason;
         button.addEventListener('click', () => {
-          if (this.choose(item.id)) {
+          const decision = this.findModalDecision(modal.id, item.id);
+          if (this.choose(item.id, decision)) {
             this.q('[data-action=play]').focus({preventScroll: true});
             return;
           }
