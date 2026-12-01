@@ -68,6 +68,7 @@ which are API backend development, domain-driven design and automated testing.
 - [**Surround with pytest.raises()**](https://betterpy.dev/latest/features/surround-with-pytest-raises/) - Wraps a statement with pytest.raises() in test contexts
 - [**Toggle pytest skip**](https://betterpy.dev/latest/features/toggle-pytest-skip/) ([PY-56066](https://youtrack.jetbrains.com/issue/PY-56066)) - Adds or removes @pytest.mark.skip decorator from a test
 - [**Toggle pytest skip from test tree**](https://betterpy.dev/latest/features/toggle-pytest-skip-from-test-tree/) - Adds or removes @pytest.mark.skip from the test tree context menu
+- [**Unparametrize pytest test**](https://betterpy.dev/latest/features/unparametrize-pytest-test/) - Expands static pytest parametrization into separate named tests
 - [**Use actual test outcome**](https://betterpy.dev/latest/features/use-actual-test-outcome/) - Replaces assertion expected values with the actual value from the last failed test run
 
 #### Inspections
