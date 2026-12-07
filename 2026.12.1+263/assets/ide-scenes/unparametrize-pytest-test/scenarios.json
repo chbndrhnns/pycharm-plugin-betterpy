@@ -1,0 +1,7484 @@
+[
+  {
+    "version": 1,
+    "id": "unparametrize-pytest-test",
+    "title": "Unparametrize pytest test",
+    "description": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+    "link": "",
+    "files": {
+      "test_discount.py": {
+        "before": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n",
+        "after": "import pytest\n\n\ndef test_discount_standard():\n    amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n",
+        "language": "python"
+      }
+    },
+    "layout": {
+      "editor": "test_discount.py",
+      "project": "my_python_project",
+      "panels": []
+    },
+    "duration": 5756,
+    "boundaries": [
+      0,
+      1000,
+      3760,
+      4756,
+      5756
+    ],
+    "runs": [],
+    "segments": {},
+    "entry": 0,
+    "branches": {
+      "__dismiss__/main/2": {
+        "frames": [
+          {
+            "time": 0,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": null,
+              "caret": null,
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "titlebar"
+                },
+                "origins": [],
+                "start": 0,
+                "end": 0,
+                "click_end": null
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1000,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/2",
+            "navigate": {}
+          },
+          {
+            "time": 1381,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            }
+          }
+        ],
+        "duration": 1381,
+        "entry": 1380,
+        "boundaries": [
+          0,
+          1000,
+          1381
+        ],
+        "runs": [],
+        "segments": {},
+        "branches": {}
+      },
+      "__dismiss__/main/3": {
+        "frames": [
+          {
+            "time": 0,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": null,
+              "caret": null,
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "titlebar"
+                },
+                "origins": [],
+                "start": 0,
+                "end": 0,
+                "click_end": null
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1000,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/2",
+            "navigate": {}
+          },
+          {
+            "time": 2380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/3",
+            "navigate": {}
+          },
+          {
+            "time": 2381,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            }
+          }
+        ],
+        "duration": 2381,
+        "entry": 2380,
+        "boundaries": [
+          0,
+          1000,
+          2381
+        ],
+        "runs": [],
+        "segments": {},
+        "branches": {}
+      },
+      "__dismiss__/main/4": {
+        "frames": [
+          {
+            "time": 0,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": null,
+              "caret": null,
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "titlebar"
+                },
+                "origins": [],
+                "start": 0,
+                "end": 0,
+                "click_end": null
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1000,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/2",
+            "navigate": {}
+          },
+          {
+            "time": 2380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/3",
+            "navigate": {}
+          },
+          {
+            "time": 2760,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [
+                  "unparametrize"
+                ],
+                "selected": "unparametrize",
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/4",
+            "navigate": {}
+          },
+          {
+            "time": 2761,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            }
+          }
+        ],
+        "duration": 2761,
+        "entry": 2760,
+        "boundaries": [
+          0,
+          1000,
+          2761
+        ],
+        "runs": [],
+        "segments": {},
+        "branches": {}
+      },
+      "__dismiss__/main/5": {
+        "frames": [
+          {
+            "time": 0,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": null,
+              "caret": null,
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "titlebar"
+                },
+                "origins": [],
+                "start": 0,
+                "end": 0,
+                "click_end": null
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1000,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "navigate": {}
+          },
+          {
+            "time": 1380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "titlebar"
+                },
+                "target": {
+                  "surface": "caret"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 1000,
+                "end": 1300,
+                "click_end": 1380
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/2",
+            "navigate": {}
+          },
+          {
+            "time": 2380,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [],
+                "selected": null,
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/3",
+            "navigate": {}
+          },
+          {
+            "time": 2760,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [
+                  "unparametrize"
+                ],
+                "selected": "unparametrize",
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/4",
+            "navigate": {}
+          },
+          {
+            "time": 3760,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": {
+                "kind": "intention",
+                "title": "Context actions",
+                "items": [
+                  {
+                    "id": "unparametrize",
+                    "label": "BetterPy: Unparametrize pytest test",
+                    "shortcut": "Enter"
+                  },
+                  {
+                    "id": "rename",
+                    "label": "Rename function"
+                  }
+                ],
+                "path": [
+                  "unparametrize"
+                ],
+                "selected": "unparametrize",
+                "anchor": {
+                  "surface": "caret"
+                }
+              },
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            },
+            "dismiss": "__dismiss__/main/5",
+            "navigate": {}
+          },
+          {
+            "time": 3761,
+            "state": {
+              "files": {
+                "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+              },
+              "file_paths": {
+                "test_discount.py": "test_discount.py"
+              },
+              "editor_groups": null,
+              "saved_layouts": {},
+              "diff_view": null,
+              "annotations": {},
+              "injections": {},
+              "environment": {},
+              "settings": null,
+              "transcript": null,
+              "directories": [],
+              "source_roots": [],
+              "transaction": null,
+              "undo_stack": [],
+              "redo_stack": [],
+              "active_file": "test_discount.py",
+              "selection": {
+                "file": "test_discount.py",
+                "start": 195,
+                "end": 212
+              },
+              "caret": {
+                "file": "test_discount.py",
+                "offset": 212
+              },
+              "diagnostics": [],
+              "menu": null,
+              "modal": null,
+              "gutters": {},
+              "decision": null,
+              "chooser": null,
+              "completion": null,
+              "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+              "edit": null,
+              "mouse": {
+                "from": {
+                  "surface": "caret"
+                },
+                "target": {
+                  "surface": "menu_item",
+                  "id": "unparametrize"
+                },
+                "origins": [
+                  {
+                    "surface": "titlebar"
+                  },
+                  {
+                    "surface": "titlebar"
+                  }
+                ],
+                "start": 2380,
+                "end": 2680,
+                "click_end": 2760
+              },
+              "documentation": null,
+              "clipboard": null,
+              "notification": "",
+              "panels": {},
+              "tokens": {
+                "test_discount.py": "0"
+              }
+            }
+          }
+        ],
+        "duration": 3761,
+        "entry": 3760,
+        "boundaries": [
+          0,
+          1000,
+          3760,
+          3761
+        ],
+        "runs": [],
+        "segments": {},
+        "branches": {}
+      }
+    },
+    "frames": [
+      {
+        "time": 0,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": null,
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "titlebar"
+            },
+            "target": {
+              "surface": "titlebar"
+            },
+            "origins": [],
+            "start": 0,
+            "end": 0,
+            "click_end": null
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 1000,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": {
+            "file": "test_discount.py",
+            "start": 195,
+            "end": 212
+          },
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 212
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "titlebar"
+            },
+            "target": {
+              "surface": "caret"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 1000,
+            "end": 1300,
+            "click_end": 1380
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 1380,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": {
+            "file": "test_discount.py",
+            "start": 195,
+            "end": 212
+          },
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 212
+          },
+          "diagnostics": [],
+          "menu": {
+            "kind": "intention",
+            "title": "Context actions",
+            "items": [
+              {
+                "id": "unparametrize",
+                "label": "BetterPy: Unparametrize pytest test",
+                "shortcut": "Enter"
+              },
+              {
+                "id": "rename",
+                "label": "Rename function"
+              }
+            ],
+            "path": [],
+            "selected": null,
+            "anchor": {
+              "surface": "caret"
+            }
+          },
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "titlebar"
+            },
+            "target": {
+              "surface": "caret"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 1000,
+            "end": 1300,
+            "click_end": 1380
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "dismiss": "__dismiss__/main/2",
+        "navigate": {}
+      },
+      {
+        "time": 2380,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": {
+            "file": "test_discount.py",
+            "start": 195,
+            "end": 212
+          },
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 212
+          },
+          "diagnostics": [],
+          "menu": {
+            "kind": "intention",
+            "title": "Context actions",
+            "items": [
+              {
+                "id": "unparametrize",
+                "label": "BetterPy: Unparametrize pytest test",
+                "shortcut": "Enter"
+              },
+              {
+                "id": "rename",
+                "label": "Rename function"
+              }
+            ],
+            "path": [],
+            "selected": null,
+            "anchor": {
+              "surface": "caret"
+            }
+          },
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "dismiss": "__dismiss__/main/3",
+        "navigate": {}
+      },
+      {
+        "time": 2760,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": {
+            "file": "test_discount.py",
+            "start": 195,
+            "end": 212
+          },
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 212
+          },
+          "diagnostics": [],
+          "menu": {
+            "kind": "intention",
+            "title": "Context actions",
+            "items": [
+              {
+                "id": "unparametrize",
+                "label": "BetterPy: Unparametrize pytest test",
+                "shortcut": "Enter"
+              },
+              {
+                "id": "rename",
+                "label": "Rename function"
+              }
+            ],
+            "path": [
+              "unparametrize"
+            ],
+            "selected": "unparametrize",
+            "anchor": {
+              "surface": "caret"
+            }
+          },
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "dismiss": "__dismiss__/main/4",
+        "navigate": {}
+      },
+      {
+        "time": 3760,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": {
+            "file": "test_discount.py",
+            "start": 195,
+            "end": 212
+          },
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 212
+          },
+          "diagnostics": [],
+          "menu": {
+            "kind": "intention",
+            "title": "Context actions",
+            "items": [
+              {
+                "id": "unparametrize",
+                "label": "BetterPy: Unparametrize pytest test",
+                "shortcut": "Enter"
+              },
+              {
+                "id": "rename",
+                "label": "Rename function"
+              }
+            ],
+            "path": [
+              "unparametrize"
+            ],
+            "selected": "unparametrize",
+            "anchor": {
+              "surface": "caret"
+            }
+          },
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "0"
+          }
+        },
+        "dismiss": "__dismiss__/main/5",
+        "navigate": {}
+      },
+      {
+        "time": 3926,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected):\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 405
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 278,
+            "end": 405,
+            "removed": "",
+            "inserted": "\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "1"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 4092,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount, expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 233
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 229,
+            "end": 233,
+            "removed": "):",
+            "inserted": " = 9"
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "2"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 4258,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount(amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 228
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 219,
+            "end": 228,
+            "removed": ",",
+            "inserted": " = 10\n   "
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "3"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 4424,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount():\n    amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 220
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 213,
+            "end": 220,
+            "removed": "",
+            "inserted": "):\n    "
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "4"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 4590,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)\ndef test_discount_standard():\n    amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 221
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 212,
+            "end": 221,
+            "removed": "",
+            "inserted": "_standard"
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "5"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 4756,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\ndef test_discount_standard():\n    amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 15
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expand static pytest.mark.parametrize cases into separate named tests with local bindings.",
+          "edit": {
+            "file": "test_discount.py",
+            "start": 15,
+            "end": 15,
+            "removed": "\n@pytest.mark.parametrize(\n    (\"amount\", \"expected\"),\n    [\n        pytest.param(10, 9, id=\"standard\"),\n        pytest.param(100, 80, marks=pytest.mark.slow, id=\"bulk\"),\n    ],\n)",
+            "inserted": ""
+          },
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "6"
+          }
+        },
+        "navigate": {}
+      },
+      {
+        "time": 5756,
+        "state": {
+          "files": {
+            "test_discount.py": "import pytest\n\n\ndef test_discount_standard():\n    amount = 10\n    expected = 9\n    assert apply_discount(amount) == expected\n\n\n@pytest.mark.slow\ndef test_discount_bulk():\n    amount = 100\n    expected = 80\n    assert apply_discount(amount) == expected\n"
+          },
+          "file_paths": {
+            "test_discount.py": "test_discount.py"
+          },
+          "editor_groups": null,
+          "saved_layouts": {},
+          "diff_view": null,
+          "annotations": {},
+          "injections": {},
+          "environment": {},
+          "settings": null,
+          "transcript": null,
+          "directories": [],
+          "source_roots": [],
+          "transaction": null,
+          "undo_stack": [],
+          "redo_stack": [],
+          "active_file": "test_discount.py",
+          "selection": null,
+          "caret": {
+            "file": "test_discount.py",
+            "offset": 15
+          },
+          "diagnostics": [],
+          "menu": null,
+          "modal": null,
+          "gutters": {},
+          "decision": null,
+          "chooser": null,
+          "completion": null,
+          "caption": "Expanded into separate named tests with local bindings and preserved per-row marks. One Undo restores the original test.",
+          "edit": null,
+          "mouse": {
+            "from": {
+              "surface": "caret"
+            },
+            "target": {
+              "surface": "menu_item",
+              "id": "unparametrize"
+            },
+            "origins": [
+              {
+                "surface": "titlebar"
+              },
+              {
+                "surface": "titlebar"
+              }
+            ],
+            "start": 2380,
+            "end": 2680,
+            "click_end": 2760
+          },
+          "documentation": null,
+          "clipboard": null,
+          "notification": "",
+          "panels": {},
+          "tokens": {
+            "test_discount.py": "6"
+          }
+        },
+        "navigate": {}
+      }
+    ],
+    "token_streams": {
+      "0": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 212,
+          "kind": "function"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "kind": "punctuation"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "kind": "plain"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "kind": "punctuation"
+        },
+        {
+          "start": 220,
+          "end": 221,
+          "kind": "plain"
+        },
+        {
+          "start": 221,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 230,
+          "kind": "punctuation"
+        },
+        {
+          "start": 230,
+          "end": 231,
+          "kind": "punctuation"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "kind": "plain"
+        },
+        {
+          "start": 232,
+          "end": 236,
+          "kind": "plain"
+        },
+        {
+          "start": 236,
+          "end": 242,
+          "kind": "keyword"
+        },
+        {
+          "start": 242,
+          "end": 243,
+          "kind": "plain"
+        },
+        {
+          "start": 243,
+          "end": 257,
+          "kind": "plain"
+        },
+        {
+          "start": 257,
+          "end": 258,
+          "kind": "punctuation"
+        },
+        {
+          "start": 258,
+          "end": 264,
+          "kind": "plain"
+        },
+        {
+          "start": 264,
+          "end": 265,
+          "kind": "punctuation"
+        },
+        {
+          "start": 265,
+          "end": 266,
+          "kind": "plain"
+        },
+        {
+          "start": 266,
+          "end": 268,
+          "kind": "operator"
+        },
+        {
+          "start": 268,
+          "end": 269,
+          "kind": "plain"
+        },
+        {
+          "start": 269,
+          "end": 277,
+          "kind": "plain"
+        },
+        {
+          "start": 277,
+          "end": 278,
+          "kind": "plain"
+        }
+      ],
+      "1": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 212,
+          "kind": "function"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "kind": "punctuation"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "kind": "plain"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "kind": "punctuation"
+        },
+        {
+          "start": 220,
+          "end": 221,
+          "kind": "plain"
+        },
+        {
+          "start": 221,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 230,
+          "kind": "punctuation"
+        },
+        {
+          "start": 230,
+          "end": 231,
+          "kind": "punctuation"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "kind": "plain"
+        },
+        {
+          "start": 232,
+          "end": 236,
+          "kind": "plain"
+        },
+        {
+          "start": 236,
+          "end": 242,
+          "kind": "keyword"
+        },
+        {
+          "start": 242,
+          "end": 243,
+          "kind": "plain"
+        },
+        {
+          "start": 243,
+          "end": 257,
+          "kind": "plain"
+        },
+        {
+          "start": 257,
+          "end": 258,
+          "kind": "punctuation"
+        },
+        {
+          "start": 258,
+          "end": 264,
+          "kind": "plain"
+        },
+        {
+          "start": 264,
+          "end": 265,
+          "kind": "punctuation"
+        },
+        {
+          "start": 265,
+          "end": 266,
+          "kind": "plain"
+        },
+        {
+          "start": 266,
+          "end": 268,
+          "kind": "operator"
+        },
+        {
+          "start": 268,
+          "end": 269,
+          "kind": "plain"
+        },
+        {
+          "start": 269,
+          "end": 277,
+          "kind": "plain"
+        },
+        {
+          "start": 277,
+          "end": 278,
+          "kind": "plain"
+        },
+        {
+          "start": 278,
+          "end": 279,
+          "kind": "plain"
+        },
+        {
+          "start": 279,
+          "end": 280,
+          "kind": "plain"
+        },
+        {
+          "start": 280,
+          "end": 287,
+          "kind": "plain"
+        },
+        {
+          "start": 287,
+          "end": 288,
+          "kind": "operator"
+        },
+        {
+          "start": 288,
+          "end": 292,
+          "kind": "plain"
+        },
+        {
+          "start": 292,
+          "end": 293,
+          "kind": "operator"
+        },
+        {
+          "start": 293,
+          "end": 297,
+          "kind": "plain"
+        },
+        {
+          "start": 297,
+          "end": 298,
+          "kind": "plain"
+        },
+        {
+          "start": 298,
+          "end": 301,
+          "kind": "keyword"
+        },
+        {
+          "start": 301,
+          "end": 302,
+          "kind": "plain"
+        },
+        {
+          "start": 302,
+          "end": 320,
+          "kind": "function"
+        },
+        {
+          "start": 320,
+          "end": 321,
+          "kind": "punctuation"
+        },
+        {
+          "start": 321,
+          "end": 322,
+          "kind": "punctuation"
+        },
+        {
+          "start": 322,
+          "end": 323,
+          "kind": "punctuation"
+        },
+        {
+          "start": 323,
+          "end": 324,
+          "kind": "plain"
+        },
+        {
+          "start": 324,
+          "end": 328,
+          "kind": "plain"
+        },
+        {
+          "start": 328,
+          "end": 334,
+          "kind": "plain"
+        },
+        {
+          "start": 334,
+          "end": 335,
+          "kind": "plain"
+        },
+        {
+          "start": 335,
+          "end": 336,
+          "kind": "operator"
+        },
+        {
+          "start": 336,
+          "end": 337,
+          "kind": "plain"
+        },
+        {
+          "start": 337,
+          "end": 340,
+          "kind": "number"
+        },
+        {
+          "start": 340,
+          "end": 341,
+          "kind": "plain"
+        },
+        {
+          "start": 341,
+          "end": 345,
+          "kind": "plain"
+        },
+        {
+          "start": 345,
+          "end": 353,
+          "kind": "plain"
+        },
+        {
+          "start": 353,
+          "end": 354,
+          "kind": "plain"
+        },
+        {
+          "start": 354,
+          "end": 355,
+          "kind": "operator"
+        },
+        {
+          "start": 355,
+          "end": 356,
+          "kind": "plain"
+        },
+        {
+          "start": 356,
+          "end": 358,
+          "kind": "number"
+        },
+        {
+          "start": 358,
+          "end": 359,
+          "kind": "plain"
+        },
+        {
+          "start": 359,
+          "end": 363,
+          "kind": "plain"
+        },
+        {
+          "start": 363,
+          "end": 369,
+          "kind": "keyword"
+        },
+        {
+          "start": 369,
+          "end": 370,
+          "kind": "plain"
+        },
+        {
+          "start": 370,
+          "end": 384,
+          "kind": "plain"
+        },
+        {
+          "start": 384,
+          "end": 385,
+          "kind": "punctuation"
+        },
+        {
+          "start": 385,
+          "end": 391,
+          "kind": "plain"
+        },
+        {
+          "start": 391,
+          "end": 392,
+          "kind": "punctuation"
+        },
+        {
+          "start": 392,
+          "end": 393,
+          "kind": "plain"
+        },
+        {
+          "start": 393,
+          "end": 395,
+          "kind": "operator"
+        },
+        {
+          "start": 395,
+          "end": 396,
+          "kind": "plain"
+        },
+        {
+          "start": 396,
+          "end": 404,
+          "kind": "plain"
+        },
+        {
+          "start": 404,
+          "end": 405,
+          "kind": "plain"
+        }
+      ],
+      "2": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 212,
+          "kind": "function"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "kind": "punctuation"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "kind": "plain"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "kind": "punctuation"
+        },
+        {
+          "start": 220,
+          "end": 221,
+          "kind": "plain"
+        },
+        {
+          "start": 221,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 230,
+          "kind": "plain"
+        },
+        {
+          "start": 230,
+          "end": 231,
+          "kind": "operator"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "kind": "plain"
+        },
+        {
+          "start": 232,
+          "end": 233,
+          "kind": "number"
+        },
+        {
+          "start": 233,
+          "end": 234,
+          "kind": "plain"
+        },
+        {
+          "start": 234,
+          "end": 238,
+          "kind": "plain"
+        },
+        {
+          "start": 238,
+          "end": 244,
+          "kind": "keyword"
+        },
+        {
+          "start": 244,
+          "end": 245,
+          "kind": "plain"
+        },
+        {
+          "start": 245,
+          "end": 259,
+          "kind": "plain"
+        },
+        {
+          "start": 259,
+          "end": 260,
+          "kind": "punctuation"
+        },
+        {
+          "start": 260,
+          "end": 266,
+          "kind": "plain"
+        },
+        {
+          "start": 266,
+          "end": 267,
+          "kind": "punctuation"
+        },
+        {
+          "start": 267,
+          "end": 268,
+          "kind": "plain"
+        },
+        {
+          "start": 268,
+          "end": 270,
+          "kind": "operator"
+        },
+        {
+          "start": 270,
+          "end": 271,
+          "kind": "plain"
+        },
+        {
+          "start": 271,
+          "end": 279,
+          "kind": "plain"
+        },
+        {
+          "start": 279,
+          "end": 280,
+          "kind": "plain"
+        },
+        {
+          "start": 280,
+          "end": 281,
+          "kind": "plain"
+        },
+        {
+          "start": 281,
+          "end": 282,
+          "kind": "plain"
+        },
+        {
+          "start": 282,
+          "end": 289,
+          "kind": "plain"
+        },
+        {
+          "start": 289,
+          "end": 290,
+          "kind": "operator"
+        },
+        {
+          "start": 290,
+          "end": 294,
+          "kind": "plain"
+        },
+        {
+          "start": 294,
+          "end": 295,
+          "kind": "operator"
+        },
+        {
+          "start": 295,
+          "end": 299,
+          "kind": "plain"
+        },
+        {
+          "start": 299,
+          "end": 300,
+          "kind": "plain"
+        },
+        {
+          "start": 300,
+          "end": 303,
+          "kind": "keyword"
+        },
+        {
+          "start": 303,
+          "end": 304,
+          "kind": "plain"
+        },
+        {
+          "start": 304,
+          "end": 322,
+          "kind": "function"
+        },
+        {
+          "start": 322,
+          "end": 323,
+          "kind": "punctuation"
+        },
+        {
+          "start": 323,
+          "end": 324,
+          "kind": "punctuation"
+        },
+        {
+          "start": 324,
+          "end": 325,
+          "kind": "punctuation"
+        },
+        {
+          "start": 325,
+          "end": 326,
+          "kind": "plain"
+        },
+        {
+          "start": 326,
+          "end": 330,
+          "kind": "plain"
+        },
+        {
+          "start": 330,
+          "end": 336,
+          "kind": "plain"
+        },
+        {
+          "start": 336,
+          "end": 337,
+          "kind": "plain"
+        },
+        {
+          "start": 337,
+          "end": 338,
+          "kind": "operator"
+        },
+        {
+          "start": 338,
+          "end": 339,
+          "kind": "plain"
+        },
+        {
+          "start": 339,
+          "end": 342,
+          "kind": "number"
+        },
+        {
+          "start": 342,
+          "end": 343,
+          "kind": "plain"
+        },
+        {
+          "start": 343,
+          "end": 347,
+          "kind": "plain"
+        },
+        {
+          "start": 347,
+          "end": 355,
+          "kind": "plain"
+        },
+        {
+          "start": 355,
+          "end": 356,
+          "kind": "plain"
+        },
+        {
+          "start": 356,
+          "end": 357,
+          "kind": "operator"
+        },
+        {
+          "start": 357,
+          "end": 358,
+          "kind": "plain"
+        },
+        {
+          "start": 358,
+          "end": 360,
+          "kind": "number"
+        },
+        {
+          "start": 360,
+          "end": 361,
+          "kind": "plain"
+        },
+        {
+          "start": 361,
+          "end": 365,
+          "kind": "plain"
+        },
+        {
+          "start": 365,
+          "end": 371,
+          "kind": "keyword"
+        },
+        {
+          "start": 371,
+          "end": 372,
+          "kind": "plain"
+        },
+        {
+          "start": 372,
+          "end": 386,
+          "kind": "plain"
+        },
+        {
+          "start": 386,
+          "end": 387,
+          "kind": "punctuation"
+        },
+        {
+          "start": 387,
+          "end": 393,
+          "kind": "plain"
+        },
+        {
+          "start": 393,
+          "end": 394,
+          "kind": "punctuation"
+        },
+        {
+          "start": 394,
+          "end": 395,
+          "kind": "plain"
+        },
+        {
+          "start": 395,
+          "end": 397,
+          "kind": "operator"
+        },
+        {
+          "start": 397,
+          "end": 398,
+          "kind": "plain"
+        },
+        {
+          "start": 398,
+          "end": 406,
+          "kind": "plain"
+        },
+        {
+          "start": 406,
+          "end": 407,
+          "kind": "plain"
+        }
+      ],
+      "3": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 212,
+          "kind": "function"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "kind": "punctuation"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "kind": "plain"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "kind": "plain"
+        },
+        {
+          "start": 220,
+          "end": 221,
+          "kind": "operator"
+        },
+        {
+          "start": 221,
+          "end": 222,
+          "kind": "plain"
+        },
+        {
+          "start": 222,
+          "end": 224,
+          "kind": "number"
+        },
+        {
+          "start": 224,
+          "end": 225,
+          "kind": "plain"
+        },
+        {
+          "start": 225,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 237,
+          "kind": "plain"
+        },
+        {
+          "start": 237,
+          "end": 238,
+          "kind": "plain"
+        },
+        {
+          "start": 238,
+          "end": 239,
+          "kind": "operator"
+        },
+        {
+          "start": 239,
+          "end": 240,
+          "kind": "plain"
+        },
+        {
+          "start": 240,
+          "end": 241,
+          "kind": "number"
+        },
+        {
+          "start": 241,
+          "end": 242,
+          "kind": "plain"
+        },
+        {
+          "start": 242,
+          "end": 246,
+          "kind": "plain"
+        },
+        {
+          "start": 246,
+          "end": 252,
+          "kind": "keyword"
+        },
+        {
+          "start": 252,
+          "end": 253,
+          "kind": "plain"
+        },
+        {
+          "start": 253,
+          "end": 267,
+          "kind": "plain"
+        },
+        {
+          "start": 267,
+          "end": 268,
+          "kind": "punctuation"
+        },
+        {
+          "start": 268,
+          "end": 274,
+          "kind": "plain"
+        },
+        {
+          "start": 274,
+          "end": 275,
+          "kind": "punctuation"
+        },
+        {
+          "start": 275,
+          "end": 276,
+          "kind": "plain"
+        },
+        {
+          "start": 276,
+          "end": 278,
+          "kind": "operator"
+        },
+        {
+          "start": 278,
+          "end": 279,
+          "kind": "plain"
+        },
+        {
+          "start": 279,
+          "end": 287,
+          "kind": "plain"
+        },
+        {
+          "start": 287,
+          "end": 288,
+          "kind": "plain"
+        },
+        {
+          "start": 288,
+          "end": 289,
+          "kind": "plain"
+        },
+        {
+          "start": 289,
+          "end": 290,
+          "kind": "plain"
+        },
+        {
+          "start": 290,
+          "end": 297,
+          "kind": "plain"
+        },
+        {
+          "start": 297,
+          "end": 298,
+          "kind": "operator"
+        },
+        {
+          "start": 298,
+          "end": 302,
+          "kind": "plain"
+        },
+        {
+          "start": 302,
+          "end": 303,
+          "kind": "operator"
+        },
+        {
+          "start": 303,
+          "end": 307,
+          "kind": "plain"
+        },
+        {
+          "start": 307,
+          "end": 308,
+          "kind": "plain"
+        },
+        {
+          "start": 308,
+          "end": 311,
+          "kind": "keyword"
+        },
+        {
+          "start": 311,
+          "end": 312,
+          "kind": "plain"
+        },
+        {
+          "start": 312,
+          "end": 330,
+          "kind": "function"
+        },
+        {
+          "start": 330,
+          "end": 331,
+          "kind": "punctuation"
+        },
+        {
+          "start": 331,
+          "end": 332,
+          "kind": "punctuation"
+        },
+        {
+          "start": 332,
+          "end": 333,
+          "kind": "punctuation"
+        },
+        {
+          "start": 333,
+          "end": 334,
+          "kind": "plain"
+        },
+        {
+          "start": 334,
+          "end": 338,
+          "kind": "plain"
+        },
+        {
+          "start": 338,
+          "end": 344,
+          "kind": "plain"
+        },
+        {
+          "start": 344,
+          "end": 345,
+          "kind": "plain"
+        },
+        {
+          "start": 345,
+          "end": 346,
+          "kind": "operator"
+        },
+        {
+          "start": 346,
+          "end": 347,
+          "kind": "plain"
+        },
+        {
+          "start": 347,
+          "end": 350,
+          "kind": "number"
+        },
+        {
+          "start": 350,
+          "end": 351,
+          "kind": "plain"
+        },
+        {
+          "start": 351,
+          "end": 355,
+          "kind": "plain"
+        },
+        {
+          "start": 355,
+          "end": 363,
+          "kind": "plain"
+        },
+        {
+          "start": 363,
+          "end": 364,
+          "kind": "plain"
+        },
+        {
+          "start": 364,
+          "end": 365,
+          "kind": "operator"
+        },
+        {
+          "start": 365,
+          "end": 366,
+          "kind": "plain"
+        },
+        {
+          "start": 366,
+          "end": 368,
+          "kind": "number"
+        },
+        {
+          "start": 368,
+          "end": 369,
+          "kind": "plain"
+        },
+        {
+          "start": 369,
+          "end": 373,
+          "kind": "plain"
+        },
+        {
+          "start": 373,
+          "end": 379,
+          "kind": "keyword"
+        },
+        {
+          "start": 379,
+          "end": 380,
+          "kind": "plain"
+        },
+        {
+          "start": 380,
+          "end": 394,
+          "kind": "plain"
+        },
+        {
+          "start": 394,
+          "end": 395,
+          "kind": "punctuation"
+        },
+        {
+          "start": 395,
+          "end": 401,
+          "kind": "plain"
+        },
+        {
+          "start": 401,
+          "end": 402,
+          "kind": "punctuation"
+        },
+        {
+          "start": 402,
+          "end": 403,
+          "kind": "plain"
+        },
+        {
+          "start": 403,
+          "end": 405,
+          "kind": "operator"
+        },
+        {
+          "start": 405,
+          "end": 406,
+          "kind": "plain"
+        },
+        {
+          "start": 406,
+          "end": 414,
+          "kind": "plain"
+        },
+        {
+          "start": 414,
+          "end": 415,
+          "kind": "plain"
+        }
+      ],
+      "4": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 212,
+          "kind": "function"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "kind": "punctuation"
+        },
+        {
+          "start": 213,
+          "end": 214,
+          "kind": "punctuation"
+        },
+        {
+          "start": 214,
+          "end": 215,
+          "kind": "punctuation"
+        },
+        {
+          "start": 215,
+          "end": 216,
+          "kind": "plain"
+        },
+        {
+          "start": 216,
+          "end": 220,
+          "kind": "plain"
+        },
+        {
+          "start": 220,
+          "end": 226,
+          "kind": "plain"
+        },
+        {
+          "start": 226,
+          "end": 227,
+          "kind": "plain"
+        },
+        {
+          "start": 227,
+          "end": 228,
+          "kind": "operator"
+        },
+        {
+          "start": 228,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 231,
+          "kind": "number"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "kind": "plain"
+        },
+        {
+          "start": 232,
+          "end": 236,
+          "kind": "plain"
+        },
+        {
+          "start": 236,
+          "end": 244,
+          "kind": "plain"
+        },
+        {
+          "start": 244,
+          "end": 245,
+          "kind": "plain"
+        },
+        {
+          "start": 245,
+          "end": 246,
+          "kind": "operator"
+        },
+        {
+          "start": 246,
+          "end": 247,
+          "kind": "plain"
+        },
+        {
+          "start": 247,
+          "end": 248,
+          "kind": "number"
+        },
+        {
+          "start": 248,
+          "end": 249,
+          "kind": "plain"
+        },
+        {
+          "start": 249,
+          "end": 253,
+          "kind": "plain"
+        },
+        {
+          "start": 253,
+          "end": 259,
+          "kind": "keyword"
+        },
+        {
+          "start": 259,
+          "end": 260,
+          "kind": "plain"
+        },
+        {
+          "start": 260,
+          "end": 274,
+          "kind": "plain"
+        },
+        {
+          "start": 274,
+          "end": 275,
+          "kind": "punctuation"
+        },
+        {
+          "start": 275,
+          "end": 281,
+          "kind": "plain"
+        },
+        {
+          "start": 281,
+          "end": 282,
+          "kind": "punctuation"
+        },
+        {
+          "start": 282,
+          "end": 283,
+          "kind": "plain"
+        },
+        {
+          "start": 283,
+          "end": 285,
+          "kind": "operator"
+        },
+        {
+          "start": 285,
+          "end": 286,
+          "kind": "plain"
+        },
+        {
+          "start": 286,
+          "end": 294,
+          "kind": "plain"
+        },
+        {
+          "start": 294,
+          "end": 295,
+          "kind": "plain"
+        },
+        {
+          "start": 295,
+          "end": 296,
+          "kind": "plain"
+        },
+        {
+          "start": 296,
+          "end": 297,
+          "kind": "plain"
+        },
+        {
+          "start": 297,
+          "end": 304,
+          "kind": "plain"
+        },
+        {
+          "start": 304,
+          "end": 305,
+          "kind": "operator"
+        },
+        {
+          "start": 305,
+          "end": 309,
+          "kind": "plain"
+        },
+        {
+          "start": 309,
+          "end": 310,
+          "kind": "operator"
+        },
+        {
+          "start": 310,
+          "end": 314,
+          "kind": "plain"
+        },
+        {
+          "start": 314,
+          "end": 315,
+          "kind": "plain"
+        },
+        {
+          "start": 315,
+          "end": 318,
+          "kind": "keyword"
+        },
+        {
+          "start": 318,
+          "end": 319,
+          "kind": "plain"
+        },
+        {
+          "start": 319,
+          "end": 337,
+          "kind": "function"
+        },
+        {
+          "start": 337,
+          "end": 338,
+          "kind": "punctuation"
+        },
+        {
+          "start": 338,
+          "end": 339,
+          "kind": "punctuation"
+        },
+        {
+          "start": 339,
+          "end": 340,
+          "kind": "punctuation"
+        },
+        {
+          "start": 340,
+          "end": 341,
+          "kind": "plain"
+        },
+        {
+          "start": 341,
+          "end": 345,
+          "kind": "plain"
+        },
+        {
+          "start": 345,
+          "end": 351,
+          "kind": "plain"
+        },
+        {
+          "start": 351,
+          "end": 352,
+          "kind": "plain"
+        },
+        {
+          "start": 352,
+          "end": 353,
+          "kind": "operator"
+        },
+        {
+          "start": 353,
+          "end": 354,
+          "kind": "plain"
+        },
+        {
+          "start": 354,
+          "end": 357,
+          "kind": "number"
+        },
+        {
+          "start": 357,
+          "end": 358,
+          "kind": "plain"
+        },
+        {
+          "start": 358,
+          "end": 362,
+          "kind": "plain"
+        },
+        {
+          "start": 362,
+          "end": 370,
+          "kind": "plain"
+        },
+        {
+          "start": 370,
+          "end": 371,
+          "kind": "plain"
+        },
+        {
+          "start": 371,
+          "end": 372,
+          "kind": "operator"
+        },
+        {
+          "start": 372,
+          "end": 373,
+          "kind": "plain"
+        },
+        {
+          "start": 373,
+          "end": 375,
+          "kind": "number"
+        },
+        {
+          "start": 375,
+          "end": 376,
+          "kind": "plain"
+        },
+        {
+          "start": 376,
+          "end": 380,
+          "kind": "plain"
+        },
+        {
+          "start": 380,
+          "end": 386,
+          "kind": "keyword"
+        },
+        {
+          "start": 386,
+          "end": 387,
+          "kind": "plain"
+        },
+        {
+          "start": 387,
+          "end": 401,
+          "kind": "plain"
+        },
+        {
+          "start": 401,
+          "end": 402,
+          "kind": "punctuation"
+        },
+        {
+          "start": 402,
+          "end": 408,
+          "kind": "plain"
+        },
+        {
+          "start": 408,
+          "end": 409,
+          "kind": "punctuation"
+        },
+        {
+          "start": 409,
+          "end": 410,
+          "kind": "plain"
+        },
+        {
+          "start": 410,
+          "end": 412,
+          "kind": "operator"
+        },
+        {
+          "start": 412,
+          "end": 413,
+          "kind": "plain"
+        },
+        {
+          "start": 413,
+          "end": 421,
+          "kind": "plain"
+        },
+        {
+          "start": 421,
+          "end": 422,
+          "kind": "plain"
+        }
+      ],
+      "5": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "kind": "plain"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "kind": "operator"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "kind": "plain"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "kind": "operator"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "kind": "plain"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "kind": "punctuation"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "kind": "plain"
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "kind": "punctuation"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "kind": "string"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "kind": "string"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "kind": "string"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "kind": "punctuation"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "string"
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "kind": "string"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "kind": "string"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "kind": "punctuation"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "kind": "punctuation"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "kind": "plain"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "punctuation"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "plain"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "kind": "plain"
+        },
+        {
+          "start": 84,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "kind": "operator"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "kind": "plain"
+        },
+        {
+          "start": 96,
+          "end": 97,
+          "kind": "punctuation"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "kind": "number"
+        },
+        {
+          "start": 99,
+          "end": 100,
+          "kind": "punctuation"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "kind": "plain"
+        },
+        {
+          "start": 101,
+          "end": 102,
+          "kind": "number"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "kind": "punctuation"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "kind": "builtin"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "kind": "operator"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "kind": "string"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "kind": "string"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "kind": "string"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "kind": "punctuation"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "kind": "punctuation"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "kind": "plain"
+        },
+        {
+          "start": 120,
+          "end": 128,
+          "kind": "plain"
+        },
+        {
+          "start": 128,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "kind": "plain"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "kind": "punctuation"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "kind": "number"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "punctuation"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "kind": "plain"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "kind": "number"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "punctuation"
+        },
+        {
+          "start": 149,
+          "end": 150,
+          "kind": "plain"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "kind": "plain"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "kind": "operator"
+        },
+        {
+          "start": 156,
+          "end": 162,
+          "kind": "plain"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "kind": "operator"
+        },
+        {
+          "start": 163,
+          "end": 167,
+          "kind": "plain"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "operator"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "kind": "plain"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "kind": "punctuation"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "kind": "plain"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "kind": "builtin"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "kind": "operator"
+        },
+        {
+          "start": 177,
+          "end": 178,
+          "kind": "string"
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "kind": "string"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "string"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "punctuation"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "kind": "punctuation"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "kind": "plain"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "kind": "plain"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "kind": "punctuation"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "kind": "punctuation"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "kind": "plain"
+        },
+        {
+          "start": 193,
+          "end": 194,
+          "kind": "punctuation"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "kind": "plain"
+        },
+        {
+          "start": 195,
+          "end": 198,
+          "kind": "keyword"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "kind": "plain"
+        },
+        {
+          "start": 199,
+          "end": 221,
+          "kind": "function"
+        },
+        {
+          "start": 221,
+          "end": 222,
+          "kind": "punctuation"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "kind": "punctuation"
+        },
+        {
+          "start": 223,
+          "end": 224,
+          "kind": "punctuation"
+        },
+        {
+          "start": 224,
+          "end": 225,
+          "kind": "plain"
+        },
+        {
+          "start": 225,
+          "end": 229,
+          "kind": "plain"
+        },
+        {
+          "start": 229,
+          "end": 235,
+          "kind": "plain"
+        },
+        {
+          "start": 235,
+          "end": 236,
+          "kind": "plain"
+        },
+        {
+          "start": 236,
+          "end": 237,
+          "kind": "operator"
+        },
+        {
+          "start": 237,
+          "end": 238,
+          "kind": "plain"
+        },
+        {
+          "start": 238,
+          "end": 240,
+          "kind": "number"
+        },
+        {
+          "start": 240,
+          "end": 241,
+          "kind": "plain"
+        },
+        {
+          "start": 241,
+          "end": 245,
+          "kind": "plain"
+        },
+        {
+          "start": 245,
+          "end": 253,
+          "kind": "plain"
+        },
+        {
+          "start": 253,
+          "end": 254,
+          "kind": "plain"
+        },
+        {
+          "start": 254,
+          "end": 255,
+          "kind": "operator"
+        },
+        {
+          "start": 255,
+          "end": 256,
+          "kind": "plain"
+        },
+        {
+          "start": 256,
+          "end": 257,
+          "kind": "number"
+        },
+        {
+          "start": 257,
+          "end": 258,
+          "kind": "plain"
+        },
+        {
+          "start": 258,
+          "end": 262,
+          "kind": "plain"
+        },
+        {
+          "start": 262,
+          "end": 268,
+          "kind": "keyword"
+        },
+        {
+          "start": 268,
+          "end": 269,
+          "kind": "plain"
+        },
+        {
+          "start": 269,
+          "end": 283,
+          "kind": "plain"
+        },
+        {
+          "start": 283,
+          "end": 284,
+          "kind": "punctuation"
+        },
+        {
+          "start": 284,
+          "end": 290,
+          "kind": "plain"
+        },
+        {
+          "start": 290,
+          "end": 291,
+          "kind": "punctuation"
+        },
+        {
+          "start": 291,
+          "end": 292,
+          "kind": "plain"
+        },
+        {
+          "start": 292,
+          "end": 294,
+          "kind": "operator"
+        },
+        {
+          "start": 294,
+          "end": 295,
+          "kind": "plain"
+        },
+        {
+          "start": 295,
+          "end": 303,
+          "kind": "plain"
+        },
+        {
+          "start": 303,
+          "end": 304,
+          "kind": "plain"
+        },
+        {
+          "start": 304,
+          "end": 305,
+          "kind": "plain"
+        },
+        {
+          "start": 305,
+          "end": 306,
+          "kind": "plain"
+        },
+        {
+          "start": 306,
+          "end": 313,
+          "kind": "plain"
+        },
+        {
+          "start": 313,
+          "end": 314,
+          "kind": "operator"
+        },
+        {
+          "start": 314,
+          "end": 318,
+          "kind": "plain"
+        },
+        {
+          "start": 318,
+          "end": 319,
+          "kind": "operator"
+        },
+        {
+          "start": 319,
+          "end": 323,
+          "kind": "plain"
+        },
+        {
+          "start": 323,
+          "end": 324,
+          "kind": "plain"
+        },
+        {
+          "start": 324,
+          "end": 327,
+          "kind": "keyword"
+        },
+        {
+          "start": 327,
+          "end": 328,
+          "kind": "plain"
+        },
+        {
+          "start": 328,
+          "end": 346,
+          "kind": "function"
+        },
+        {
+          "start": 346,
+          "end": 347,
+          "kind": "punctuation"
+        },
+        {
+          "start": 347,
+          "end": 348,
+          "kind": "punctuation"
+        },
+        {
+          "start": 348,
+          "end": 349,
+          "kind": "punctuation"
+        },
+        {
+          "start": 349,
+          "end": 350,
+          "kind": "plain"
+        },
+        {
+          "start": 350,
+          "end": 354,
+          "kind": "plain"
+        },
+        {
+          "start": 354,
+          "end": 360,
+          "kind": "plain"
+        },
+        {
+          "start": 360,
+          "end": 361,
+          "kind": "plain"
+        },
+        {
+          "start": 361,
+          "end": 362,
+          "kind": "operator"
+        },
+        {
+          "start": 362,
+          "end": 363,
+          "kind": "plain"
+        },
+        {
+          "start": 363,
+          "end": 366,
+          "kind": "number"
+        },
+        {
+          "start": 366,
+          "end": 367,
+          "kind": "plain"
+        },
+        {
+          "start": 367,
+          "end": 371,
+          "kind": "plain"
+        },
+        {
+          "start": 371,
+          "end": 379,
+          "kind": "plain"
+        },
+        {
+          "start": 379,
+          "end": 380,
+          "kind": "plain"
+        },
+        {
+          "start": 380,
+          "end": 381,
+          "kind": "operator"
+        },
+        {
+          "start": 381,
+          "end": 382,
+          "kind": "plain"
+        },
+        {
+          "start": 382,
+          "end": 384,
+          "kind": "number"
+        },
+        {
+          "start": 384,
+          "end": 385,
+          "kind": "plain"
+        },
+        {
+          "start": 385,
+          "end": 389,
+          "kind": "plain"
+        },
+        {
+          "start": 389,
+          "end": 395,
+          "kind": "keyword"
+        },
+        {
+          "start": 395,
+          "end": 396,
+          "kind": "plain"
+        },
+        {
+          "start": 396,
+          "end": 410,
+          "kind": "plain"
+        },
+        {
+          "start": 410,
+          "end": 411,
+          "kind": "punctuation"
+        },
+        {
+          "start": 411,
+          "end": 417,
+          "kind": "plain"
+        },
+        {
+          "start": 417,
+          "end": 418,
+          "kind": "punctuation"
+        },
+        {
+          "start": 418,
+          "end": 419,
+          "kind": "plain"
+        },
+        {
+          "start": 419,
+          "end": 421,
+          "kind": "operator"
+        },
+        {
+          "start": 421,
+          "end": 422,
+          "kind": "plain"
+        },
+        {
+          "start": 422,
+          "end": 430,
+          "kind": "plain"
+        },
+        {
+          "start": 430,
+          "end": 431,
+          "kind": "plain"
+        }
+      ],
+      "6": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "keyword"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "kind": "plain"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "kind": "plain"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "kind": "plain"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "kind": "plain"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "kind": "plain"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "kind": "keyword"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "kind": "plain"
+        },
+        {
+          "start": 20,
+          "end": 42,
+          "kind": "function"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "kind": "punctuation"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "kind": "punctuation"
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "kind": "punctuation"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "kind": "plain"
+        },
+        {
+          "start": 46,
+          "end": 50,
+          "kind": "plain"
+        },
+        {
+          "start": 50,
+          "end": 56,
+          "kind": "plain"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "plain"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "kind": "operator"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "kind": "plain"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "kind": "number"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "kind": "plain"
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "kind": "plain"
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "kind": "plain"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "kind": "plain"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "kind": "operator"
+        },
+        {
+          "start": 76,
+          "end": 77,
+          "kind": "plain"
+        },
+        {
+          "start": 77,
+          "end": 78,
+          "kind": "number"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "kind": "plain"
+        },
+        {
+          "start": 79,
+          "end": 83,
+          "kind": "plain"
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "kind": "keyword"
+        },
+        {
+          "start": 89,
+          "end": 90,
+          "kind": "plain"
+        },
+        {
+          "start": 90,
+          "end": 104,
+          "kind": "plain"
+        },
+        {
+          "start": 104,
+          "end": 105,
+          "kind": "punctuation"
+        },
+        {
+          "start": 105,
+          "end": 111,
+          "kind": "plain"
+        },
+        {
+          "start": 111,
+          "end": 112,
+          "kind": "punctuation"
+        },
+        {
+          "start": 112,
+          "end": 113,
+          "kind": "plain"
+        },
+        {
+          "start": 113,
+          "end": 115,
+          "kind": "operator"
+        },
+        {
+          "start": 115,
+          "end": 116,
+          "kind": "plain"
+        },
+        {
+          "start": 116,
+          "end": 124,
+          "kind": "plain"
+        },
+        {
+          "start": 124,
+          "end": 125,
+          "kind": "plain"
+        },
+        {
+          "start": 125,
+          "end": 126,
+          "kind": "plain"
+        },
+        {
+          "start": 126,
+          "end": 127,
+          "kind": "plain"
+        },
+        {
+          "start": 127,
+          "end": 134,
+          "kind": "plain"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "kind": "operator"
+        },
+        {
+          "start": 135,
+          "end": 139,
+          "kind": "plain"
+        },
+        {
+          "start": 139,
+          "end": 140,
+          "kind": "operator"
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "kind": "plain"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "kind": "plain"
+        },
+        {
+          "start": 145,
+          "end": 148,
+          "kind": "keyword"
+        },
+        {
+          "start": 148,
+          "end": 149,
+          "kind": "plain"
+        },
+        {
+          "start": 149,
+          "end": 167,
+          "kind": "function"
+        },
+        {
+          "start": 167,
+          "end": 168,
+          "kind": "punctuation"
+        },
+        {
+          "start": 168,
+          "end": 169,
+          "kind": "punctuation"
+        },
+        {
+          "start": 169,
+          "end": 170,
+          "kind": "punctuation"
+        },
+        {
+          "start": 170,
+          "end": 171,
+          "kind": "plain"
+        },
+        {
+          "start": 171,
+          "end": 175,
+          "kind": "plain"
+        },
+        {
+          "start": 175,
+          "end": 181,
+          "kind": "plain"
+        },
+        {
+          "start": 181,
+          "end": 182,
+          "kind": "plain"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "kind": "operator"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "kind": "plain"
+        },
+        {
+          "start": 184,
+          "end": 187,
+          "kind": "number"
+        },
+        {
+          "start": 187,
+          "end": 188,
+          "kind": "plain"
+        },
+        {
+          "start": 188,
+          "end": 192,
+          "kind": "plain"
+        },
+        {
+          "start": 192,
+          "end": 200,
+          "kind": "plain"
+        },
+        {
+          "start": 200,
+          "end": 201,
+          "kind": "plain"
+        },
+        {
+          "start": 201,
+          "end": 202,
+          "kind": "operator"
+        },
+        {
+          "start": 202,
+          "end": 203,
+          "kind": "plain"
+        },
+        {
+          "start": 203,
+          "end": 205,
+          "kind": "number"
+        },
+        {
+          "start": 205,
+          "end": 206,
+          "kind": "plain"
+        },
+        {
+          "start": 206,
+          "end": 210,
+          "kind": "plain"
+        },
+        {
+          "start": 210,
+          "end": 216,
+          "kind": "keyword"
+        },
+        {
+          "start": 216,
+          "end": 217,
+          "kind": "plain"
+        },
+        {
+          "start": 217,
+          "end": 231,
+          "kind": "plain"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "kind": "punctuation"
+        },
+        {
+          "start": 232,
+          "end": 238,
+          "kind": "plain"
+        },
+        {
+          "start": 238,
+          "end": 239,
+          "kind": "punctuation"
+        },
+        {
+          "start": 239,
+          "end": 240,
+          "kind": "plain"
+        },
+        {
+          "start": 240,
+          "end": 242,
+          "kind": "operator"
+        },
+        {
+          "start": 242,
+          "end": 243,
+          "kind": "plain"
+        },
+        {
+          "start": 243,
+          "end": 251,
+          "kind": "plain"
+        },
+        {
+          "start": 251,
+          "end": 252,
+          "kind": "plain"
+        }
+      ]
+    }
+  }
+]
