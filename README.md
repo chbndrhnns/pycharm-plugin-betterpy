@@ -134,6 +134,7 @@ which are API backend development, domain-driven design and automated testing.
 - [**Return path highlighting**](https://betterpy.dev/latest/features/return-path-highlighting/) - Highlights explicit return statements when the caret is on a function return annotation
 
 #### Filters & Suppressors
+- [**Item operation usages**](https://betterpy.dev/latest/features/code-quality/#item-operation-usages) ([PY-45269](https://youtrack.jetbrains.com/issue/PY-45269)) - Finds implicit bracket operations as usages of Python \_\_getitem\_\_, \_\_setitem\_\_, and \_\_delitem\_\_ methods
 - [**Suppress missing docstrings on overloads**](https://betterpy.dev/latest/features/missing-docstring-overload-suppressor/) ([PY-56267](https://youtrack.jetbrains.com/issue/PY-56267)) - Suppresses PyCharm's missing docstring inspection for typing overload signatures.
 - [**Usage filtering**](https://betterpy.dev/latest/features/usage-filtering/) ([PY-56092](https://youtrack.jetbrains.com/issue/PY-56092)) - Adds Find Usages filters for type annotations and test-source references
 
@@ -145,6 +146,7 @@ which are API backend development, domain-driven design and automated testing.
 - [**Enhance Structure View**](https://betterpy.dev/latest/features/enhanced-python-structure-view/) - Master switch for BetterPy structure-view filters, overload hiding, and pytest-specific icons.
 - [**Enhanced Go to Implementation presentation**](https://betterpy.dev/latest/features/py-goto-target-presentation/) ([PY-82520](https://youtrack.jetbrains.com/issue/PY-82520)) - Prepends class name to method name in Go to Implementation popup when names are identical
 - [**Filter private members**](https://betterpy.dev/latest/features/structure-view-private-members-filter/) - Adds a filter to hide private members in the structure view
+- [**Fold traceback frames**](https://betterpy.dev/latest/features/fold-traceback-frames/) - Folds library and framework frames in Python tracebacks
 - [**Hide overloads**](https://betterpy.dev/latest/features/structure-view-overload-hiding/) - Hides typing overload signatures from the structure view while keeping the implementation visible.
 - [**Icons for pytest tests and fixtures**](https://betterpy.dev/latest/features/structure-view-pytest-kind-icons/) ([PY-60483](https://youtrack.jetbrains.com/issue/PY-60483)) - Renders tests, fixtures, and normal functions with distinct icons in the structure view. Filters to show/hide tests and fixtures are added when viewing a test file.
 - [**Interpreter Cleaner**](https://betterpy.dev/latest/features/interpreter-cleaner/) ([PY-93286](https://youtrack.jetbrains.com/issue/PY-93286), [PY-93932](https://youtrack.jetbrains.com/issue/PY-93932)) - Review Python SDKs registered in the IDE, filter broken interpreters, and purge stale SDK entries from a non-modal tool window. Managed environments (Poetry, Pipenv, Uv, Hatch, Conda) are shown with their disk size but are never deleted by the cleaner — use the respective tool to remove them.
